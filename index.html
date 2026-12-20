@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Nexory, tu tienda de tecnología y gaming. Potenciá tu mundo.">
+
+    <meta name="theme-color" content="#0B0D12">
+
+    <title>NEXORY | Tecnología & Gaming</title>
+
+    <!-- Tipografías -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Orbitron:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Iconos -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- CSS propio -->
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+
+<body>
+
+    <!-- Barra superior -->
+
+    <div class="barra-superior">
+        <p>
+            <i class="bi bi-truck" aria-hidden="true"></i>
+            Envíos a todo Uruguay
+        </p>
+
+        <p>
+            <i class="bi bi-shield-check" aria-hidden="true"></i>
+            Compras simuladas de forma segura
+        </p>
+    </div>
+
+    <!-- Encabezado -->
+
+    <header class="header" id="inicio">
+
+        <div class="header-contenedor">
+
+            <a href="#inicio" class="logo">
+                <span class="logo-icono">N</span>
+
+                <div class="logo-texto">
+                    <span class="logo-nombre">NEXORY</span>
+                    <span class="logo-subtitulo">
+                        TECHNOLOGY & GAMING
+                    </span>
+                </div>
+            </a>
+
+            <nav class="navegacion" id="navegacion"
+                aria-label="Navegación principal">
+
+                <ul>
+                    <li>
+                        <a href="#inicio">Inicio</a>
+                    </li>
+
+                    <li>
+                        <a href="#productos">Productos</a>
+                    </li>
+
+                    <li>
+                        <a href="#categorias">Categorías</a>
+                    </li>
+
+                    <li>
+                        <a href="#productos" id="verOfertas">
+                            Ofertas
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#nosotros">Nosotros</a>
+                    </li>
+                </ul>
+
+            </nav>
+
+            <div class="header-acciones">
+
+                <button type="button" id="btnBuscar"
+                    class="btn-icono" aria-label="Buscar productos">
+
+                    <i class="bi bi-search"></i>
+                </button>
+
+                <button type="button" id="btnFavoritos"
+                    class="btn-icono" aria-label="Ver favoritos"
+                    aria-pressed="false">
+
+                    <i class="bi bi-heart"></i>
+
+                    <span id="contadorFavoritos"
+                        class="contador">0</span>
+                </button>
+
+                <button type="button" id="btnCarrito"
+                    class="btn-icono" aria-label="Abrir carrito">
+
+                    <i class="bi bi-cart3"></i>
+
+                    <span id="contadorCarrito"
+                        class="contador">0</span>
+                </button>
+
+                <button type="button" id="btnMenu"
+                    class="btn-menu" aria-label="Abrir menú"
+                    aria-controls="navegacion"
+                    aria-expanded="false">
+
+                    <i class="bi bi-list"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- Banner principal -->
+
+        <section class="hero">
+
+            <div class="hero-contenido">
+
+                <span class="hero-etiqueta">
+                    NEXT LEVEL GAMING
+                </span>
+
+                <h1>
+                    Potenciá
+                    <span>tu mundo.</span>
+                </h1>
+
+                <p>
+                    Descubrí tecnología diseñada para llevar
+                    tu experiencia al siguiente nivel.
+                </p>
+
+                <div class="hero-botones">
+
+                    <a href="#productos" class="btn-primario">
+                        Explorar tienda
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                    <a href="#categorias" class="btn-secundario">
+                        Ver categorías
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-imagen" aria-hidden="true">
+                <!-- Aquí colocaremos el banner gaming -->
+            </div>
+
+        </section>
+
+        <!-- Beneficios -->
+
+        <section class="beneficios"
+            aria-label="Beneficios de Nexory">
+
+            <article class="beneficio">
+                <i class="bi bi-truck" aria-hidden="true"></i>
+
+                <div>
+                    <h3>Envíos nacionales</h3>
+                    <p>A todo Uruguay</p>
+                </div>
+            </article>
+
+            <article class="beneficio">
+                <i class="bi bi-shield-check" aria-hidden="true"></i>
+
+                <div>
+                    <h3>Compra segura</h3>
+                    <p>Proceso de compra simulado</p>
+                </div>
+            </article>
+
+            <article class="beneficio">
+                <i class="bi bi-award" aria-hidden="true"></i>
+
+                <div>
+                    <h3>Calidad premium</h3>
+                    <p>Tecnología seleccionada</p>
+                </div>
+            </article>
+
+            <article class="beneficio">
+                <i class="bi bi-headset" aria-hidden="true"></i>
+
+                <div>
+                    <h3>Atención personalizada</h3>
+                    <p>Estamos para ayudarte</p>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- Categorías -->
+
+        <section class="seccion categorias" id="categorias">
+
+            <div class="seccion-encabezado">
+
+                <span class="seccion-etiqueta">
+                    ENCONTRÁ LO QUE BUSCÁS
+                </span>
+
+                <h2>Explorá nuestras categorías</h2>
+
+                <p>
+                    Todo lo que necesitás para mejorar tu setup.
+                </p>
+
+            </div>
+
+            <div class="categorias-grid"
+                id="contenedorCategorias">
+
+                <!-- Categorías generadas desde JavaScript -->
+
+            </div>
+
+        </section>
+
+        <!-- Catálogo -->
+
+        <section class="seccion productos" id="productos">
+
+            <div class="seccion-encabezado">
+
+                <span class="seccion-etiqueta">
+                    NEXORY STORE
+                </span>
+
+                <h2>Nuestros productos</h2>
+
+                <p>
+                    Encontrá la tecnología ideal para vos.
+                </p>
+
+            </div>
+
+            <!-- Buscador y filtros -->
+
+            <div class="filtros">
+
+                <div class="filtro-grupo">
+
+                    <label for="buscarProducto">
+                        Buscar producto
+                    </label>
+
+                    <div class="buscador">
+
+                        <i class="bi bi-search"
+                            aria-hidden="true"></i>
+
+                        <input type="search"
+                            id="buscarProducto"
+                            placeholder="¿Qué estás buscando?">
+
+                    </div>
+
+                </div>
+
+                <div class="filtro-grupo">
+
+                    <label for="filtroCategoria">
+                        Categoría
+                    </label>
+
+                    <select id="filtroCategoria">
+                        <option value="todos">
+                            Todas las categorías
+                        </option>
+                    </select>
+
+                </div>
+
+                <div class="filtro-grupo">
+
+                    <label for="filtroMarca">Marca</label>
+
+                    <select id="filtroMarca">
+                        <option value="todos">
+                            Todas las marcas
+                        </option>
+                    </select>
+
+                </div>
+
+                <div class="filtro-grupo">
+
+                    <label for="ordenProductos">
+                        Ordenar por
+                    </label>
+
+                    <select id="ordenProductos">
+
+                        <option value="predeterminado">
+                            Relevancia
+                        </option>
+
+                        <option value="menor-precio">
+                            Menor precio
+                        </option>
+
+                        <option value="mayor-precio">
+                            Mayor precio
+                        </option>
+
+                        <option value="nombre-asc">
+                            Nombre: A - Z
+                        </option>
+
+                        <option value="nombre-desc">
+                            Nombre: Z - A
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <button type="button" id="limpiarFiltros"
+                    class="btn-limpiar">
+
+                    <i class="bi bi-arrow-counterclockwise"></i>
+                    Limpiar filtros
+
+                </button>
+
+            </div>
+
+            <!-- Contador -->
+
+            <div class="catalogo-informacion">
+
+                <p id="contadorProductos" aria-live="polite">
+                    0 productos encontrados
+                </p>
+
+            </div>
+
+            <!-- Indicador de carga -->
+
+            <div class="cargando" id="cargando"
+                role="status" hidden>
+
+                <div class="spinner"></div>
+
+                <p>Cargando productos...</p>
+
+            </div>
+
+            <!-- Error de carga -->
+
+            <div class="error-carga" id="errorCarga"
+                role="alert" hidden>
+
+                <i class="bi bi-exclamation-triangle"></i>
+
+                <h3>No pudimos cargar los productos</h3>
+
+                <p>Intentá nuevamente en unos segundos.</p>
+
+                <button type="button" id="reintentarCarga"
+                    class="btn-primario">
+
+                    Reintentar
+
+                </button>
+
+            </div>
+
+            <!-- Sin resultados -->
+
+            <div class="sin-resultados" id="sinResultados"
+                role="status" hidden>
+
+                <i class="bi bi-search"></i>
+
+                <h3>No encontramos productos</h3>
+
+                <p>Probá utilizando otros filtros.</p>
+
+            </div>
+
+            <!-- Productos dinámicos -->
+
+            <div class="productos-grid"
+                id="contenedorProductos">
+
+                <!-- Productos obtenidos desde el JSON -->
+
+            </div>
+
+            <button type="button" id="cargarMas"
+                class="btn-secundario" hidden>
+
+                Cargar más productos
+
+            </button>
+
+        </section>
+
+        <!-- Nosotros -->
+
+        <section class="seccion nosotros" id="nosotros">
+
+            <div class="nosotros-contenido">
+
+                <span class="seccion-etiqueta">
+                    NUESTRA IDENTIDAD
+                </span>
+
+                <h2>Somos NEXORY</h2>
+
+                <p>
+                    Creemos que la tecnología es mucho más
+                    que un conjunto de dispositivos.
+                    Es una herramienta para crear, jugar,
+                    trabajar y superar tus propios límites.
+                </p>
+
+                <p>
+                    NEXORY nace como un proyecto educativo
+                    que simula una tienda de tecnología
+                    y gaming.
+                </p>
+
+                <a href="#productos" class="btn-primario">
+                    Descubrí nuestros productos
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Carrito de compras -->
+
+    <dialog class="carrito-panel" id="carritoPanel"
+        aria-labelledby="tituloCarrito">
+
+        <div class="carrito-encabezado">
+
+            <h2 id="tituloCarrito">
+                <i class="bi bi-cart3"></i>
+                Mi carrito
+            </h2>
+
+            <button type="button" id="cerrarCarrito"
+                class="btn-icono" aria-label="Cerrar carrito">
+
+                <i class="bi bi-x-lg"></i>
+
+            </button>
+
+        </div>
+
+        <div class="carrito-vacio" id="carritoVacio">
+
+            <i class="bi bi-cart-x" aria-hidden="true"></i>
+
+            <h3>Tu carrito está vacío</h3>
+
+            <p>Agregá productos para comenzar tu compra.</p>
+
+        </div>
+
+        <div class="carrito-productos"
+            id="contenedorCarrito">
+
+            <!-- Productos agregados al carrito -->
+
+        </div>
+
+        <div class="carrito-resumen" id="resumenCarrito"
+            hidden>
+
+            <!-- Cupón de descuento -->
+
+            <div class="cupon">
+
+                <label for="codigoCupon">
+                    Código de descuento
+                </label>
+
+                <div class="cupon-grupo">
+
+                    <input type="text" id="codigoCupon"
+                        placeholder="Ingresá tu cupón">
+
+                    <button type="button" id="aplicarCupon">
+                        Aplicar
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="resumen-fila">
+                <span>Subtotal</span>
+                <strong id="subtotalCarrito">$0</strong>
+            </div>
+
+            <div class="resumen-fila">
+                <span>Descuento</span>
+                <strong id="descuentoCarrito">$0</strong>
+            </div>
+
+            <div class="resumen-fila">
+                <span>Envío</span>
+                <strong id="envioCarrito">$0</strong>
+            </div>
+
+            <div class="resumen-fila resumen-total">
+                <span>Total</span>
+                <strong id="totalCarrito">$0</strong>
+            </div>
+
+            <button type="button" id="finalizarCompra"
+                class="btn-primario">
+
+                Finalizar compra
+                <i class="bi bi-arrow-right"></i>
+
+            </button>
+
+            <button type="button" id="vaciarCarrito"
+                class="btn-vaciar">
+
+                <i class="bi bi-trash3"></i>
+                Vaciar carrito
+
+            </button>
+
+        </div>
+
+    </dialog>
+
+    <!-- Formulario de compra -->
+
+    <dialog class="checkout-panel" id="checkoutPanel"
+        aria-labelledby="tituloCheckout">
+
+        <div class="checkout-encabezado">
+
+            <h2 id="tituloCheckout">Finalizar compra</h2>
+
+            <button type="button" id="cerrarCheckout"
+                class="btn-icono" aria-label="Cerrar formulario">
+
+                <i class="bi bi-x-lg"></i>
+
+            </button>
+
+        </div>
+
+        <p>
+            Esta compra es una simulación educativa.
+            No se realizará ningún cobro real.
+        </p>
+
+        <form id="formularioCompra">
+
+            <div class="formulario-grupo">
+
+                <label for="nombreCliente">
+                    Nombre completo
+                </label>
+
+                <input type="text" id="nombreCliente"
+                    name="nombre" autocomplete="name"
+                    required>
+
+            </div>
+
+            <div class="formulario-grupo">
+
+                <label for="emailCliente">
+                    Correo electrónico
+                </label>
+
+                <input type="email" id="emailCliente"
+                    name="email" autocomplete="email"
+                    required>
+
+            </div>
+
+            <div class="formulario-grupo">
+
+                <label for="direccionCliente">
+                    Dirección de entrega
+                </label>
+
+                <input type="text" id="direccionCliente"
+                    name="direccion"
+                    autocomplete="street-address"
+                    required>
+
+            </div>
+
+            <div class="formulario-grupo">
+
+                <label for="departamentoCliente">
+                    Departamento
+                </label>
+
+                <select id="departamentoCliente"
+                    name="departamento" required>
+
+                    <option value="">
+                        Seleccioná un departamento
+                    </option>
+
+                    <!-- Departamentos cargados desde JSON -->
+
+                </select>
+
+            </div>
+
+            <div class="formulario-grupo">
+
+                <label for="metodoPago">
+                    Método de pago simulado
+                </label>
+
+                <select id="metodoPago"
+                    name="metodoPago" required>
+
+                    <option value="">
+                        Seleccioná un método de pago
+                    </option>
+
+                    <option value="credito">
+                        Tarjeta de crédito
+                    </option>
+
+                    <option value="debito">
+                        Tarjeta de débito
+                    </option>
+
+                    <option value="transferencia">
+                        Transferencia bancaria
+                    </option>
+
+                    <option value="efectivo">
+                        Efectivo
+                    </option>
+
+                </select>
+
+            </div>
+
+            <div class="checkout-total">
+
+                <span>Total a pagar</span>
+
+                <strong id="totalCheckout">$0</strong>
+
+            </div>
+
+            <button type="submit" class="btn-primario">
+
+                <i class="bi bi-check-circle"></i>
+                Confirmar pedido
+
+            </button>
+
+        </form>
+
+    </dialog>
+
+    <!-- Pie de página -->
+
+    <footer class="footer">
+
+        <div class="footer-contenedor">
+
+            <div class="footer-marca">
+
+                <h2>NEXORY</h2>
+
+                <p>Potenciá tu mundo.</p>
+
+                <p>
+                    Tecnología & Gaming.
+                </p>
+
+            </div>
+
+            <div class="footer-enlaces">
+
+                <h3>Navegación</h3>
+
+                <a href="#inicio">Inicio</a>
+                <a href="#productos">Productos</a>
+                <a href="#categorias">Categorías</a>
+                <a href="#nosotros">Nosotros</a>
+
+            </div>
+
+            <div class="footer-pagos">
+
+                <h3>Métodos de pago simulados</h3>
+
+                <div class="metodos-pago">
+
+                    <i class="bi bi-credit-card"
+                        aria-label="Tarjetas"></i>
+
+                    <i class="bi bi-bank"
+                        aria-label="Transferencia"></i>
+
+                    <i class="bi bi-cash-stack"
+                        aria-label="Efectivo"></i>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="footer-inferior">
+
+            <p>
+                &copy; 2026 NEXORY.
+            </p>
+
+            <p>
+                Proyecto final de JavaScript - Coderhouse.
+                Sitio desarrollado con fines educativos.
+            </p>
+
+        </div>
+
+       </footer>
+
+    <!-- SweetAlert2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- JavaScript principal -->
+    <script type="module" src="./js/main.js"></script>
+
+</body>
+</html>
